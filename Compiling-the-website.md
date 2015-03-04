@@ -7,7 +7,8 @@ In order to compile the website, a few things are needed:
 1. The [Rstudio IDE](http://rstudio.org)
 2. The [Rmarkdown package](http://rmarkdown.rstudio.com)
 3. The [knitcitations package](https://github.com/cboettig/knitcitations)
-2. This script to run the content of the website: `install.packages(c("poppr", "mmod", "genetics", "magrittr"))`
+2. This script to run the content of the website: 
+    - `install.packages(c("poppr", "mmod", "genetics", "magrittr"))`
 3. perl
 4. [The `Roman` perl module](http://search.cpan.org/~chorny/Roman-1.22/lib/Roman.pm)
 
